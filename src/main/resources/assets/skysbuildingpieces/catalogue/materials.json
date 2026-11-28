@@ -1682,5 +1682,16 @@
     "blocks": {
       "full": "minecraft:grass_path"
     }
+  },
+  {
+    "name": "Clay",
+    "id": "minecraft:clay",
+    "type": "dirt",
+    "hardness": 0.6,
+    "textures": "minecraft:blocks/clay",
+    "blocks": {
+      "full": "minecraft:clay"
+    },
+    "group": "dirt"
   }
 ]

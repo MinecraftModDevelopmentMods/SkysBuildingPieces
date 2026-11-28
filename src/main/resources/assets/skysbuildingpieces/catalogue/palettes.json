@@ -2539,5 +2539,59 @@
     "materials": [
       "minecraft:grass_path"
     ]
+  },
+  {
+    "id": "coarse_dirt_slab_00",
+    "group": "dirt",
+    "shape": "slab",
+    "states": 2,
+    "materials": [
+      "minecraft:dirt_coarse"
+    ]
+  },
+  {
+    "id": "mycelium_slab_00",
+    "group": "dirt",
+    "shape": "slab",
+    "states": 2,
+    "materials": [
+      "minecraft:dirt_mycelium"
+    ]
+  },
+  {
+    "id": "podzol_slab_00",
+    "group": "dirt",
+    "shape": "slab",
+    "states": 2,
+    "materials": [
+      "minecraft:dirt_podzol"
+    ]
+  },
+  {
+    "id": "clay_slab_00",
+    "group": "dirt",
+    "shape": "slab",
+    "states": 2,
+    "materials": [
+      "minecraft:clay"
+    ]
+  },
+  {
+    "id": "clay_horizontal_step_00",
+    "group": "dirt",
+    "shape": "horizontal_step",
+    "states": 8,
+    "materials": [
+      "minecraft:clay"
+    ]
+  },
+  {
+    "id": "clay_corner_00",
+    "group": "dirt",
+    "shape": "corner",
+    "states": 8,
+    "materials": [
+      "minecraft:clay"
+    ]
   }
 ]
