@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/rooted_dirt_horizontal_step",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:rooted_dirt_corner"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "skysbuildingpieces:rooted_dirt_horizontal_step"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:rooted_dirt_corner"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:rooted_dirt_horizontal_step"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/clay_corner",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:clay_horizontal_step"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "skysbuildingpieces:clay_corner"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:clay_corner"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:clay_horizontal_step"
+    }
+  ]
+}

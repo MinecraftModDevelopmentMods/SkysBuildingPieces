@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/minecraft/mycelium",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:dirt_mycelium_slab"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "minecraft:mycelium"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:dirt_mycelium_slab"
+    }
+  ]
+}

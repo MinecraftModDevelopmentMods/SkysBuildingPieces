@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/dripstone_block_horizontal_step",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:dripstone_block_corner"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "skysbuildingpieces:dripstone_block_horizontal_step"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:dripstone_block_corner"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:dripstone_block_horizontal_step"
+    }
+  ]
+}

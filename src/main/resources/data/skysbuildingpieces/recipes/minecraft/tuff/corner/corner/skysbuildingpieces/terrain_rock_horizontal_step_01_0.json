@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/tuff_corner",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:tuff_horizontal_step"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "skysbuildingpieces:tuff_corner"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:tuff_corner"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:tuff_horizontal_step"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/minecraft/rooted_dirt",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:rooted_dirt_slab"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "minecraft:rooted_dirt"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:rooted_dirt_slab"
+    }
+  ]
+}
