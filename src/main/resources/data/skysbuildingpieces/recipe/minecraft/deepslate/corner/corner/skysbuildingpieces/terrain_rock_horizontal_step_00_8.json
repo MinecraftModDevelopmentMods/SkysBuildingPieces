@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/deepslate_corner",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": "skysbuildingpieces:deepslate_horizontal_step"
+  },
+  "result": {
+    "id": "skysbuildingpieces:deepslate_corner",
+    "count": 4
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:deepslate_corner"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:deepslate_horizontal_step"
+    }
+  ]
+}

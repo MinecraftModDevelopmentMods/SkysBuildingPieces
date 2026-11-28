@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/clay_slab",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:clay"
+  },
+  "result": {
+    "id": "skysbuildingpieces:clay_slab",
+    "count": 6
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:clay_slab"
+    }
+  ]
+}
