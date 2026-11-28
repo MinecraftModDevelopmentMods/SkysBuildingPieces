@@ -122,3 +122,4 @@ config.skysbuildingpieces.directionalSlabPlacement=Colocación direccional de lo
 config.skysbuildingpieces.directionalSlabPlacement.tooltip=Permite colocar losas normales en vertical haciendo clic en caras y bordes. Reinicia tras cambiar esta opción.
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces=Reemplazar piezas antiguas
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces.tooltip=Sustituye las piezas antiguas compatibles si está instalado el mod original. Haz antes una copia de tu mundo.
+material.skysbuildingpieces.minecraft.clay=Arcilla

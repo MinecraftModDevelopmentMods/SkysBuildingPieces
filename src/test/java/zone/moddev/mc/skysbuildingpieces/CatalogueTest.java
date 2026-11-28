@@ -38,7 +38,7 @@ class CatalogueTest {
             sha.append(String.format("%02X", b));
         }
 
-        assertEquals("7B3B193A6806DC17FD315A58E0ED8802A692404CE6D6422D52E8D954A5C6802E", sha.toString());
+        assertEquals("45EDA0738C1C7479A188C3B87C6A31D647422B351AA5AE97E31919AD22DEB5C2", sha.toString());
 
         com.google.gson.JsonArray all = new com.google.gson.JsonParser()
                 .parse(new String(bytes, java.nio.charset.StandardCharsets.UTF_8)).getAsJsonArray();
@@ -75,9 +75,9 @@ class CatalogueTest {
     void permanentCatalogueAndBudget() {
         Catalogue catalogue = Catalogue.INSTANCE;
 
-        assertEquals(103, catalogue.materials.size());
-        assertEquals(237, catalogue.palettes.size());
-        assertEquals(238, catalogue.palettes.size() + 1);
+        assertEquals(104, catalogue.materials.size());
+        assertEquals(243, catalogue.palettes.size());
+        assertEquals(244, catalogue.palettes.size() + 1);
         assertTrue(catalogue.palettes.size() + 1 <= 256);
 
         Set<String> coverage = new HashSet<String>();

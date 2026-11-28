@@ -1,0 +1,100 @@
+{
+  "variants": {
+    "meta=0,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_0"
+    },
+    "meta=0,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_0"
+    },
+    "meta=1,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_1"
+    },
+    "meta=1,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_1"
+    },
+    "meta=2,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_2"
+    },
+    "meta=2,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_2"
+    },
+    "meta=3,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_3"
+    },
+    "meta=3,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_3"
+    },
+    "meta=4,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_4"
+    },
+    "meta=4,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_4"
+    },
+    "meta=5,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_5"
+    },
+    "meta=5,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_5"
+    },
+    "meta=6,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_6"
+    },
+    "meta=6,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_6"
+    },
+    "meta=7,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_7"
+    },
+    "meta=7,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_7"
+    },
+    "meta=8,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_0"
+    },
+    "meta=8,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_0"
+    },
+    "meta=9,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_1"
+    },
+    "meta=9,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_1"
+    },
+    "meta=10,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_2"
+    },
+    "meta=10,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_2"
+    },
+    "meta=11,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_3"
+    },
+    "meta=11,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_3"
+    },
+    "meta=12,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_4"
+    },
+    "meta=12,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_4"
+    },
+    "meta=13,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_5"
+    },
+    "meta=13,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_5"
+    },
+    "meta=14,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_6"
+    },
+    "meta=14,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_6"
+    },
+    "meta=15,snowy=false": {
+      "model": "skysbuildingpieces:clay_horizontal_step_7"
+    },
+    "meta=15,snowy=true": {
+      "model": "skysbuildingpieces:clay_horizontal_step_7"
+    }
+  }
+}

@@ -122,3 +122,4 @@ config.skysbuildingpieces.directionalSlabPlacement=ハーフブロックの向�
 config.skysbuildingpieces.directionalSlabPlacement.tooltip=面や縁をクリックして、通常のハーフブロックを縦に設置できるようにします。変更後は再起動してください。
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces=旧式の建材を置き換える
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces.tooltip=元のMODが入っているときに、対応する旧パーツを置き換えます。先にワールドをバックアップしてください。
+material.skysbuildingpieces.minecraft.clay=粘土

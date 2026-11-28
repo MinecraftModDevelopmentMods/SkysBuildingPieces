@@ -94,7 +94,10 @@ public final class PieceItem extends ItemBlock {
 
         switch (shape) {
             case SLAB:
-                EnumFacing slabSide = SlabPlacement.side(face, hitX, hitY, hitZ);
+                EnumFacing slabSide = Pieces.state(materialId, Shape.VERTICAL_SLAB, 0) != null
+                        ? SlabPlacement.side(face, hitX, hitY, hitZ)
+                        : face == EnumFacing.DOWN || face.getAxis().isHorizontal() && hitY > .5f
+                                ? EnumFacing.UP : EnumFacing.DOWN;
                 placedShape = SlabPlacement.shape(slabSide);
                 orientation = SlabPlacement.orientation(slabSide);
                 break;
