@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/minecraft/tuff",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:tuff_slab"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "minecraft:tuff"
+  }
+}
