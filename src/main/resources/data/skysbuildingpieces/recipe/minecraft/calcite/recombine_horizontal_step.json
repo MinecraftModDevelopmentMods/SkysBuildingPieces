@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/calcite_slab",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "skysbuildingpieces:calcite_horizontal_step"
+  },
+  "result": {
+    "id": "skysbuildingpieces:calcite_slab",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:calcite_horizontal_step"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:calcite_slab"
+    }
+  ]
+}

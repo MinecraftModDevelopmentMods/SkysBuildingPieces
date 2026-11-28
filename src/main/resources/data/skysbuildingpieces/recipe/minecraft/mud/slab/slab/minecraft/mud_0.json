@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/mud_slab",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:mud"
+  },
+  "result": {
+    "id": "skysbuildingpieces:mud_slab",
+    "count": 6
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:mud_slab"
+    }
+  ]
+}
