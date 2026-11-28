@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.13.121012
+
+- Add matching pieces for podzol, mycelium, rooted dirt, mud, clay, blue ice and several natural cave rocks.
+
 ## 0.3.12.121012
 
 - Fix a crash when checking large item stacks in storage mods such as Sophisticated Storage.
