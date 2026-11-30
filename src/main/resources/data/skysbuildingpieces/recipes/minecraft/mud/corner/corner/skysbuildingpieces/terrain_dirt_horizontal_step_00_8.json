@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/mud_corner",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:mud_horizontal_step"
+    }
+  },
+  "result": {
+    "count": 4,
+    "item": "skysbuildingpieces:mud_corner"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:mud_corner"
+    },
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:mud_horizontal_step"
+    }
+  ]
+}

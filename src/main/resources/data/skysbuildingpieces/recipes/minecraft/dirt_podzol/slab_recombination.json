@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/minecraft/podzol",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:dirt_podzol_slab"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "minecraft:podzol"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:dirt_podzol_slab"
+    }
+  ]
+}

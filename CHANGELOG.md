@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.12.120012
+
+- Add matching pieces for podzol, mycelium, rooted dirt, mud, clay, blue ice and several natural cave rocks.
+
 ## 0.3.11.120012
 
 - Preserve full item counts and custom data when recovering older pieces from large storage stacks.

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/blue_ice_slab",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": {
+      "item": "minecraft:blue_ice"
+    }
+  },
+  "result": {
+    "count": 6,
+    "item": "skysbuildingpieces:blue_ice_slab"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:blue_ice_slab"
+    }
+  ]
+}

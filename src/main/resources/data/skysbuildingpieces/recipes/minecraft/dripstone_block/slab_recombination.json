@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/minecraft/dripstone_block",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:dripstone_block_slab"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "minecraft:dripstone_block"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:dripstone_block_slab"
+    }
+  ]
+}
