@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.12.112021
+
+- Add matching pieces for coarse dirt, podzol, mycelium and clay.
+- Craft coarse dirt and podzol slabs from three matching blocks placed diagonally.
+
 ## 0.3.11.112021
 
 - Preserve full item counts and custom data when recovering older pieces from large storage stacks.

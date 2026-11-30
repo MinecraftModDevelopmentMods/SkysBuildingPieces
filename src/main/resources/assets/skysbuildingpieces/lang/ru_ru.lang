@@ -122,3 +122,4 @@ config.skysbuildingpieces.directionalSlabPlacement=Установка плит �
 config.skysbuildingpieces.directionalSlabPlacement.tooltip=Позволяет ставить обычные плиты вертикально, нажимая на грани и края. После изменения перезапустите игру.
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces=Заменять старые детали
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces.tooltip=Заменяет поддерживаемые старые детали, если установлен исходный мод. Сначала сделайте резервную копию мира.
+material.skysbuildingpieces.minecraft.clay=Глина

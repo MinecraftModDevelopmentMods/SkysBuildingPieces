@@ -1050,6 +1050,136 @@
     ]
   },
   {
+    "recipe": "skysbuildingpieces:minecraft/clay/corner/corner/skysbuildingpieces/clay_horizontal_step_00_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/horizontal_step/soil_step/minecraft/clay_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "minecraft:clay",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/horizontal_step/step/skysbuildingpieces/clay_slab_00_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:clay_slab_00",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/recombine_corner",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 1
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 2
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 3
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/recombine_horizontal_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 1
+      },
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 2
+      },
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 3
+      },
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/slab/slab/minecraft/clay_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "minecraft:clay",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/slab_recombination",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:clay_slab_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:clay_slab_00",
+        "data": 1
+      }
+    ]
+  },
+  {
     "recipe": "skysbuildingpieces:minecraft/coal_block/corner/corner/skysbuildingpieces/rock_horizontal_step_01_8",
     "owner": "skysbuildingpieces",
     "ingredients": [
@@ -2308,6 +2438,16 @@
     ]
   },
   {
+    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/horizontal_step/step/skysbuildingpieces/coarse_dirt_slab_00_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:coarse_dirt_slab_00",
+        "data": 0
+      }
+    ]
+  },
+  {
     "recipe": "skysbuildingpieces:minecraft/dirt_coarse/recombine_corner",
     "owner": "skysbuildingpieces",
     "ingredients": [
@@ -2342,6 +2482,90 @@
       {
         "item": "skysbuildingpieces:dirt_corner_00",
         "data": 15
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/recombine_horizontal_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 8
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 9
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 10
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 11
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 12
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 13
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 14
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_00",
+        "data": 15
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/recombine_vertical_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/slab/diagonal_slab/minecraft/dirt_1",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "minecraft:dirt",
+        "data": 1
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/slab_recombination",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:coarse_dirt_slab_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:coarse_dirt_slab_00",
+        "data": 1
       }
     ]
   },
@@ -2406,6 +2630,16 @@
     ]
   },
   {
+    "recipe": "skysbuildingpieces:minecraft/dirt_mycelium/horizontal_step/step/skysbuildingpieces/mycelium_slab_00_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:mycelium_slab_00",
+        "data": 0
+      }
+    ]
+  },
+  {
     "recipe": "skysbuildingpieces:minecraft/dirt_mycelium/recombine_corner",
     "owner": "skysbuildingpieces",
     "ingredients": [
@@ -2440,6 +2674,90 @@
       {
         "item": "skysbuildingpieces:dirt_corner_01",
         "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_mycelium/recombine_horizontal_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 1
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 2
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 3
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_mycelium/recombine_vertical_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 8
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 9
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 10
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 11
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_mycelium/slab/slab/minecraft/mycelium_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "minecraft:mycelium",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_mycelium/slab_recombination",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:mycelium_slab_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:mycelium_slab_00",
+        "data": 1
       }
     ]
   },
@@ -2504,6 +2822,16 @@
     ]
   },
   {
+    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/horizontal_step/step/skysbuildingpieces/podzol_slab_00_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:podzol_slab_00",
+        "data": 0
+      }
+    ]
+  },
+  {
     "recipe": "skysbuildingpieces:minecraft/dirt_podzol/recombine_corner",
     "owner": "skysbuildingpieces",
     "ingredients": [
@@ -2538,6 +2866,90 @@
       {
         "item": "skysbuildingpieces:dirt_corner_01",
         "data": 15
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/recombine_horizontal_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 8
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 9
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 10
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 11
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 12
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 13
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 14
+      },
+      {
+        "item": "skysbuildingpieces:dirt_horizontal_step_01",
+        "data": 15
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/recombine_vertical_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 12
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 13
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 14
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 15
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/slab/diagonal_slab/minecraft/dirt_2",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "minecraft:dirt",
+        "data": 2
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/slab_recombination",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:podzol_slab_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:podzol_slab_00",
+        "data": 1
       }
     ]
   },
