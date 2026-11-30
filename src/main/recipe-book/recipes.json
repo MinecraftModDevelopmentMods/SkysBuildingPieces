@@ -1050,12 +1050,70 @@
     ]
   },
   {
+    "recipe": "skysbuildingpieces:minecraft/clay/corner/corner/skysbuildingpieces/clay_horizontal_step_00_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:clay_horizontal_step_00",
+        "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/horizontal_step/soil_step/minecraft/clay_0",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "minecraft:clay",
+        "data": 0
+      }
+    ]
+  },
+  {
     "recipe": "skysbuildingpieces:minecraft/clay/horizontal_step/step/skysbuildingpieces/clay_slab_00_0",
     "owner": "skysbuildingpieces",
     "ingredients": [
       {
         "item": "skysbuildingpieces:clay_slab_00",
         "data": 0
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/clay/recombine_corner",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 0
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 1
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 2
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 3
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpieces:clay_corner_00",
+        "data": 7
       }
     ]
   },
@@ -2466,7 +2524,29 @@
     ]
   },
   {
-    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/slab/slab/minecraft/dirt_1",
+    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/recombine_vertical_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 4
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 5
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 6
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_coarse/slab/diagonal_slab/minecraft/dirt_1",
     "owner": "skysbuildingpieces",
     "ingredients": [
       {
@@ -2632,6 +2712,28 @@
       {
         "item": "skysbuildingpieces:dirt_horizontal_step_01",
         "data": 7
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_mycelium/recombine_vertical_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 8
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 9
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 10
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 11
       }
     ]
   },
@@ -2806,7 +2908,29 @@
     ]
   },
   {
-    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/slab/slab/minecraft/dirt_2",
+    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/recombine_vertical_step",
+    "owner": "skysbuildingpieces",
+    "ingredients": [
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 12
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 13
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 14
+      },
+      {
+        "item": "skysbuildingpieces:dirt_vertical_step_00",
+        "data": 15
+      }
+    ]
+  },
+  {
+    "recipe": "skysbuildingpieces:minecraft/dirt_podzol/slab/diagonal_slab/minecraft/dirt_2",
     "owner": "skysbuildingpieces",
     "ingredients": [
       {

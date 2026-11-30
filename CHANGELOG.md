@@ -3,6 +3,7 @@
 ## 0.3.12.112021
 
 - Add matching pieces for coarse dirt, podzol, mycelium and clay.
+- Craft coarse dirt and podzol slabs from three matching blocks placed diagonally.
 
 ## 0.3.11.112021
 

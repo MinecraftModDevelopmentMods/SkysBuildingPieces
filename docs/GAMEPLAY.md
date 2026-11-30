@@ -74,13 +74,16 @@ For raw stone, snow, decorative sandstone and mossy/cracked/chiseled stone brick
 slabs, use two full blocks diagonally to make four slabs. Their full-block rows
 already belong to native recipes, which remain unchanged.
 
+For coarse dirt and podzol slabs, put three matching blocks diagonally in a
+crafting table to make six slabs.
+
 For decorative sandstone and mossy/cracked/chiseled stone brick stairs, use six
 matching regular slabs in the stair pattern to make four stairs. Their full-block
 stair patterns still produce vanilla's ordinary sandstone or stone brick stairs.
 
 Horizontal and vertical step items can also be rotated one for one. Either
-kind can be cut into corners. Soil steps use full dirt, coarse dirt, podzol,
-mycelium or grass blocks because their horizontal slabs are outside this mod.
+kind can be cut into corners. You can also make soil steps from two matching
+full blocks placed diagonally.
 
 Smooth stone has no obtainable full block item in Minecraft 1.12.2. Use
 vanilla smooth stone slabs for its stairs and walls; the output

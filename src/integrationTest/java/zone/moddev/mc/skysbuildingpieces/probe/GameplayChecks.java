@@ -197,6 +197,8 @@ public final class GameplayChecks {
         for (PieceBlock block : Pieces.BLOCKS.values()) {
             if (block.palette.shape == Shape.SLAB) {
                 for (int slot = 0; slot < block.palette.materials.size(); slot++) {
+                    String materialId = block.palette.materials.get(slot);
+                    boolean hasVerticalSlab = Pieces.state(materialId, Shape.VERTICAL_SLAB, 0) != null;
                     for (EnumFacing face : EnumFacing.values()) {
                         for (int click = 0; click < 5; click++) {
                             for (boolean sneak : new boolean[] { false, true }) {
@@ -236,15 +238,22 @@ public final class GameplayChecks {
                                             EnumFacing.DOWN, EnumFacing.UP }[click];
                                 }
 
+                                // Materials supplied only as horizontal slabs follow vanilla half selection.
+                                if (!hasVerticalSlab) {
+                                    boolean topHalf = face == EnumFacing.DOWN
+                                            || face.getAxis().isHorizontal() && hitY > .5f;
+                                    expected = topHalf ? EnumFacing.UP : EnumFacing.DOWN;
+                                }
+
                                 ItemStack stack = new ItemStack(Item.getItemFromBlock(block), 2, slot * 2);
 
                                 require(use(stack, player, world, anchor, EnumHand.MAIN_HAND, face, hitX, hitY,
                                         hitZ) == EnumActionResult.SUCCESS,
                                         "slab face/edge placement " + face + " " + click);
                                 require(world.getBlockState(position)
-                                        .equals(Pieces.state(block.palette.materials.get(slot), slabShape(expected),
+                                        .equals(Pieces.state(materialId, slabShape(expected),
                                                 slabOrientation(expected))),
-                                        "slab selects correct half " + face + " " + click);
+                                        "slab selects correct half for " + materialId + " " + face + " " + click);
                                 require(stack.getCount() == 1 && world.getBlockState(anchor).getBlock() == Blocks.STONE,
                                         "one item consumed; supporting block intact");
                                 checked++;
