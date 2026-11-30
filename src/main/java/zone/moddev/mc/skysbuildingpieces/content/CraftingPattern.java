@@ -2,7 +2,8 @@ package zone.moddev.mc.skysbuildingpieces.content;
 
 /** Stable patterns and quantities, independent of Minecraft initialization. */
 public enum CraftingPattern {
-    SLAB(6, "XXX"), VERTICAL_SLAB(6, "X", "X", "X"), STEP(4, "X ", " X"), SOIL_STEP(8, "X ", " X"),
+    SLAB(6, "XXX"), DIAGONAL_SLAB(6, "X  ", " X ", "  X"), VERTICAL_SLAB(6, "X", "X", "X"),
+    STEP(4, "X ", " X"), SOIL_STEP(8, "X ", " X"),
     ROCK_STEP(12, "X  ", " X ", "  X"), CORNER(4, "XX"),
     STAIRS(4, "X  ", "XX ", "XXX"), WALL(6, "XX", "XX", "XX"), PANE(16, "XXX", "XXX"), ROTATE(1, "X");
 
@@ -53,5 +54,13 @@ public enum CraftingPattern {
 
     public static boolean rotateOnlySlab(String material) {
         return material.equals("minecraft:stone") || material.equals("minecraft:snow") || wildcardNativeCuts(material);
+    }
+
+    public static CraftingPattern slabPattern(String material) {
+        // Grass Slabs' dirt recipe also matches these two dirt variants on legacy Minecraft.
+        if (material.equals("minecraft:dirt_coarse") || material.equals("minecraft:dirt_podzol")) {
+            return DIAGONAL_SLAB;
+        }
+        return rotateOnlySlab(material) ? STEP : SLAB;
     }
 }
