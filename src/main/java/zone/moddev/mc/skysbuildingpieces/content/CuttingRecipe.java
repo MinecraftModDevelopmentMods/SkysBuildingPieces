@@ -85,9 +85,7 @@ public final class CuttingRecipe extends ShapedRecipes {
             // Keep native row recipes (including snow layers and wildcard decorative cuts). A diagonal pair provides
             // the missing slab variants.
             if (material.block("slab") == null) {
-                add(material, Shape.SLAB,
-                        CraftingPattern.rotateOnlySlab(material.id) ? CraftingPattern.STEP : CraftingPattern.SLAB, full,
-                        half);
+                add(material, Shape.SLAB, CraftingPattern.slabPattern(material.id), full, half);
             }
 
             ItemStack horizontal = Pieces.stack(Pieces.state(material.id, Shape.SLAB, 1), 1);
