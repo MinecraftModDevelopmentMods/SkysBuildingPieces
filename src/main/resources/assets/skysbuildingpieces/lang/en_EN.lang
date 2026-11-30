@@ -122,3 +122,4 @@ config.skysbuildingpieces.directionalSlabPlacement=Directional slab placement
 config.skysbuildingpieces.directionalSlabPlacement.tooltip=Allow regular slabs to be placed vertically using face and edge clicks. Restart after changing this.
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces=Replace legacy pieces
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces.tooltip=Replace supported legacy pieces when their original mod is installed. Back up your world first.
+material.skysbuildingpieces.minecraft.clay=Clay

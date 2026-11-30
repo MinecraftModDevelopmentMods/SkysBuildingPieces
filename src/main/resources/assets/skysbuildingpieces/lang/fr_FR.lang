@@ -122,3 +122,4 @@ config.skysbuildingpieces.directionalSlabPlacement=Placement directionnel des da
 config.skysbuildingpieces.directionalSlabPlacement.tooltip=Permet de poser les dalles à la verticale en cliquant sur une face ou une arête. Redémarre après avoir modifié ce réglage.
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces=Remplacer les anciennes pièces
 config.skysbuildingpieces.forceReplaceBuildingBricksPieces.tooltip=Remplace les pièces anciennes prises en charge si leur mod d'origine est installé. Fais d'abord une copie de ton monde.
+material.skysbuildingpieces.minecraft.clay=Argile

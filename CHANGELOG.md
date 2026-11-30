@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.11.110021
+
+- Add matching pieces for coarse dirt, podzol, mycelium and clay.
+
 ## 0.3.10.110021
 
 - Preserve full item counts and custom data when recovering older pieces from large storage stacks.
