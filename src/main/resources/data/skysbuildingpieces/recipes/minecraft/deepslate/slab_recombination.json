@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/minecraft/deepslate",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": {
+      "item": "skysbuildingpieces:deepslate_slab"
+    }
+  },
+  "result": {
+    "count": 1,
+    "item": "minecraft:deepslate"
+  },
+  "conditions": [
+    {
+      "type": "forge:item_exists",
+      "item": "skysbuildingpieces:deepslate_slab"
+    }
+  ]
+}
