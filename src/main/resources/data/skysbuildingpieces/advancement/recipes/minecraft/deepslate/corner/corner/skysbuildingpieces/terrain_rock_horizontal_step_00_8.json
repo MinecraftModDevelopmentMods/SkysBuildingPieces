@@ -1,0 +1,43 @@
+{
+  "criteria": {
+    "has_ingredient": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "skysbuildingpieces:deepslate_horizontal_step"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "skysbuildingpieces:minecraft/deepslate/corner/corner/skysbuildingpieces/terrain_rock_horizontal_step_00_8"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_ingredient",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "skysbuildingpieces:minecraft/deepslate/corner/corner/skysbuildingpieces/terrain_rock_horizontal_step_00_8"
+    ]
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:deepslate_corner"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:deepslate_horizontal_step"
+    }
+  ]
+}
