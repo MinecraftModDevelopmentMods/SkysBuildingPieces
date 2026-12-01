@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/dirt_mycelium_slab",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "skysbuildingpieces:dirt_mycelium_vertical_step"
+  },
+  "result": {
+    "id": "skysbuildingpieces:dirt_mycelium_slab",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:dirt_mycelium_slab"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:dirt_mycelium_vertical_step"
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.12.2602002
+
+- Add matching pieces for podzol, mycelium, rooted dirt, mud, clay, blue ice and several natural cave rocks.
+
 ## 0.3.11.2602002
 
 - Leave unrelated storage inventories alone during legacy recovery.

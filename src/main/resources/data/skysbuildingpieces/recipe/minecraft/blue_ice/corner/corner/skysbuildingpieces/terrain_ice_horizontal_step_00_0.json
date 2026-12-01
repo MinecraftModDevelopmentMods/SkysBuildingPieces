@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/blue_ice_corner",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": "skysbuildingpieces:blue_ice_horizontal_step"
+  },
+  "result": {
+    "id": "skysbuildingpieces:blue_ice_corner",
+    "count": 4
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:blue_ice_corner"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:blue_ice_horizontal_step"
+    }
+  ]
+}

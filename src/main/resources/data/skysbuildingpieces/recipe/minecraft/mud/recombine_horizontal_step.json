@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/mud_slab",
+  "pattern": [
+    "X",
+    "X"
+  ],
+  "key": {
+    "X": "skysbuildingpieces:mud_horizontal_step"
+  },
+  "result": {
+    "id": "skysbuildingpieces:mud_slab",
+    "count": 1
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:mud_horizontal_step"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:mud_slab"
+    }
+  ]
+}

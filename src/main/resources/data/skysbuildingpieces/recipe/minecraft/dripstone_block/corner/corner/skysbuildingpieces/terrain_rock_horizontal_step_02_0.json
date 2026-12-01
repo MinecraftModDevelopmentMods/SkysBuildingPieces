@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/dripstone_block_corner",
+  "pattern": [
+    "XX"
+  ],
+  "key": {
+    "X": "skysbuildingpieces:dripstone_block_horizontal_step"
+  },
+  "result": {
+    "id": "skysbuildingpieces:dripstone_block_corner",
+    "count": 4
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:dripstone_block_corner"
+    },
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:dripstone_block_horizontal_step"
+    }
+  ]
+}
