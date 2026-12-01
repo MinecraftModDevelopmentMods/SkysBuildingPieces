@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/dirt_mycelium_slab",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:mycelium"
+  },
+  "result": {
+    "id": "skysbuildingpieces:dirt_mycelium_slab",
+    "count": 6
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:dirt_mycelium_slab"
+    }
+  ]
+}

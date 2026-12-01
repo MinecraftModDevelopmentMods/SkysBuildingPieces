@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "group": "skys/result/skysbuildingpieces/dirt_podzol_slab",
+  "pattern": [
+    "XXX"
+  ],
+  "key": {
+    "X": "minecraft:podzol"
+  },
+  "result": {
+    "id": "skysbuildingpieces:dirt_podzol_slab",
+    "count": 6
+  },
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:registered",
+      "value": "skysbuildingpieces:dirt_podzol_slab"
+    }
+  ]
+}
