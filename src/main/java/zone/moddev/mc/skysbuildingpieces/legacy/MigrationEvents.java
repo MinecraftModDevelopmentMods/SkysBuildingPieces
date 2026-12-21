@@ -12,6 +12,7 @@ import net.minecraft.tileentity.TileEntity;
 import net.minecraft.util.EnumFacing;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.chunk.Chunk;
+import net.minecraft.world.storage.loot.ILootContainer;
 import net.minecraftforge.event.entity.EntityJoinWorldEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
 import net.minecraftforge.event.world.*;
@@ -225,6 +226,11 @@ public final class MigrationEvents {
     }
 
     private static void inventory(IInventory inventory) {
+        // Reading even one slot rolls a chest minecart's loot before a player opens it.
+        if (inventory instanceof ILootContainer && ((ILootContainer) inventory).getLootTable() != null) {
+            return;
+        }
+
         for (int slotIndex = 0; slotIndex < inventory.getSizeInventory(); slotIndex++) {
             ItemStack legacyStack = inventory.getStackInSlot(slotIndex);
             ItemStack updated = convert(legacyStack, null);

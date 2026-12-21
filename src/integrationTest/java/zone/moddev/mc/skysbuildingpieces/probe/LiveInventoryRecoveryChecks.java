@@ -1,11 +1,15 @@
 package zone.moddev.mc.skysbuildingpieces.probe;
 
+import net.minecraft.entity.item.EntityMinecartChest;
 import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.nbt.NBTTagList;
+import net.minecraft.util.ResourceLocation;
 import net.minecraft.world.WorldServer;
+import net.minecraftforge.common.MinecraftForge;
+import net.minecraftforge.event.entity.EntityJoinWorldEvent;
 import zone.moddev.mc.skysbuildingpieces.legacy.LegacyBridge;
 import zone.moddev.mc.skysbuildingpieces.legacy.MigrationEvents;
 
@@ -15,6 +19,8 @@ final class LiveInventoryRecoveryChecks {
     }
 
     static void run(WorldServer world) {
+        checkMinecartLoot(world);
+
         for (int count : new int[] {1, 64, 99, 100, 127, 128, 255, 256, 1895, Integer.MAX_VALUE}) {
             ItemStack ordinary = new ItemStack(Blocks.STONE, count);
             require(MigrationEvents.convert(ordinary, world) == ordinary,
@@ -68,6 +74,29 @@ final class LiveInventoryRecoveryChecks {
         require(stopped && container.getTagCompound().equals(beforeFailure),
                 "An unknown nested material stops before any source data changes");
         System.out.println("BUILDING_PIECES_LIVE_STORAGE_PASS counts=1,64,99,100,127,128,255,256,1895,2147483647 nested=true atomic=true");
+    }
+
+    private static void checkMinecartLoot(WorldServer world) {
+        ResourceLocation table = new ResourceLocation("minecraft", "chests/abandoned_mineshaft");
+        EntityMinecartChest unopened = new EntityMinecartChest(world);
+        unopened.setLootTable(table, 413L);
+
+        EntityMinecartChest stored = new EntityMinecartChest(world);
+        ItemStack original = historical(7);
+        stored.setInventorySlotContents(3, original.copy());
+
+        for (int pass = 0; pass < 2; pass++) {
+            MinecraftForge.EVENT_BUS.post(new EntityJoinWorldEvent(unopened, world));
+            require(table.equals(unopened.getLootTable()) && unopened.serializeNBT().getLong("LootTableSeed") == 413L,
+                    "Leave the loot table and seed for the player who opens the minecart");
+
+            MinecraftForge.EVENT_BUS.post(new EntityJoinWorldEvent(stored, world));
+            ItemStack piece = stored.getStackInSlot(3);
+            require(piece != null && piece.getItem().getRegistryName().getResourceDomain().equals("skysbuildingpieces")
+                            && piece.stackSize == 7 && original.getTagCompound().equals(piece.getTagCompound()),
+                    "Recover existing minecart contents in place and keep their custom data");
+        }
+        System.out.println("BUILDING_PIECES_MINECART_PASS unopened=true stored=true repeat=true");
     }
 
     private static ItemStack historical(int count) {

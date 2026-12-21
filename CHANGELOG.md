@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.12.110021
+
+- Fixed a bug where loading an old world could generate the loot in chest minecarts before anyone opened them.
+
 ## 0.3.11.110021
 
 - Add matching pieces for coarse dirt, podzol, mycelium and clay.
